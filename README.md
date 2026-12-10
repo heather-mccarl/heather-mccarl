@@ -1,6 +1,6 @@
 # Heather McCarl
 
-Data scientist in Saint Paul, MN. Twenty-three years building predictive models in regulated
+Data scientist and AI Consultant in Saint Paul, MN. Twenty-three years building predictive models in regulated
 financial services: credit risk, fraud detection, identity verification, and collections.
 
 Most of my work has lived where messy data meets rules that are not negotiable. Fair lending
